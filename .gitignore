@@ -1,0 +1,6 @@
+# Collected datasets are never committed
+raw.json
+channels_ranked.json
+snapshot_outliers.json
+outliers_*.md
+__pycache__/
