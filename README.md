@@ -39,20 +39,33 @@ collected with the official YouTube Data API. No API calls are made by the
 analysis scripts themselves, so re-running them costs no quota.
 
 - `analyze_outliers.py` — ranks videos by their ratio to their own
-  channel's median view count (outliers over raw views), always showing
-  both the ratio and the absolute numbers with full citations (channel,
-  untruncated title, views, date, URL). Keeps a snapshot per run and
-  reports the delta against the previous run (new channels, new outliers).
+channel's median view count (outliers over raw views), always showing
+both the ratio and the absolute numbers with full citations (channel,
+untruncated title, views, date, URL). Keeps a snapshot per run and
+reports the delta against the previous run (new channels, new outliers).
 - `analyze.py` — an earlier, simpler ranking pass over the same collected
-  data (channels by recent views, videos by views/day).
+data (channels by recent views, videos by views/day).
 - `validator_template.md` — a one-page go / no-go sheet for evaluating a
-  niche or topic candidate, scored only on measured numbers from the
-  outlier analysis, with estimates labeled as estimates.
+niche or topic candidate, scored only on measured numbers from the
+outlier analysis, with estimates labeled as estimates.
 
 **Input format:** the scripts read a `raw.json` in the same folder with
 `channels` (title, subscriber count, recent video IDs) and `videos`
 (snippet + statistics) as returned by the YouTube Data API. Collected
 datasets are not included in this repository.
+
+## Built on
+
+The skills and tools in this repository are original workflow instructions
+and analysis code, written to use the third-party services below. They do
+not redistribute those services' code or documentation.
+
+- [FxTwitter](https://github.com/FixTweet/FxTwitter) — the public FxTwitter
+  API that the X post reader skill calls.
+- [Grok Build](https://x.ai) — the Grok Build CLI by xAI (SpaceXSI), whose
+  `x_search` the search skill drives in read-only mode.
+- [YouTube Data API](https://developers.google.com/youtube/v3) — Google's
+  official API, the source of the collected data the analysis tools run on.
 
 ## Author
 
