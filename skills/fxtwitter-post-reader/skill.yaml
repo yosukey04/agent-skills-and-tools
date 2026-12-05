@@ -1,0 +1,5 @@
+name: "fxtwitter_post_reader"
+title: "X Post Reader (FxTwitter)"
+description: "Read a public X (Twitter) post from its URL without logging in to X, returning the full text, author, engagement counts and media URLs via the FxTwitter API. Use whenever the user shares an x.com or twitter.com post link or asks what a post says."
+category: "Work and knowledge"
+include_in_prompt: true
