@@ -1,0 +1,5 @@
+name: "grok_x_search"
+title: "X Search (Grok Build)"
+description: "Search public X (Twitter) posts by topic or keyword through the Grok Build CLI's x_search, read-only, and verify each found post with the FxTwitter reader before reporting. Use when the user asks to find posts about a topic on X."
+category: "Work and knowledge"
+include_in_prompt: true
